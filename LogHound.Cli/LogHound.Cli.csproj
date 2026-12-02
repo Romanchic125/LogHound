@@ -10,7 +10,5 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
-<ItemGroup>
-    <ProjectReference Include="..\LogHound.Core\LogHound.Core.csproj" />
-  </ItemGroup>
+
 </Project>
